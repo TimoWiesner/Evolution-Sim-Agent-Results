@@ -1,0 +1,15 @@
+{
+  "asset": "evosim-gpt-terra-sequential-v2-r4-linux-x86_64.tar.gz",
+  "sha256": "a90e987429e7ec8f146dafcd0d49562edb3d8e7c06edeab016043a53abfe9048",
+  "size_bytes": 625110,
+  "build_ok": true,
+  "self_contained": true,
+  "self_contained_detail": "",
+  "screenshots": [
+    "main.png",
+    "charts.png"
+  ],
+  "release_tag": "gpt-terra-sequential-v2-r4",
+  "source_commit": "c8ee3dbb3ff95734e627e06e6e0ee069d2e6b95e",
+  "packaged": "2026-12-18T07:47:45.171717+00:00"
+}

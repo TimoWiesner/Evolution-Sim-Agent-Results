@@ -1,0 +1,16 @@
+{
+  "asset": "evosim-gpt-astra-sequential-v2-r1-linux-x86_64.tar.gz",
+  "sha256": "c2ddf92fe953f79e063caf83d5734a323f7df2f8f767bf5d722e890ade06cf58",
+  "size_bytes": 827827,
+  "build_ok": true,
+  "self_contained": true,
+  "self_contained_detail": "",
+  "screenshots": [
+    "main.png",
+    "charts.png",
+    "generations.png"
+  ],
+  "release_tag": "gpt-astra-sequential-v2-r1",
+  "source_commit": "0120400229b3b432bf195326c9d6dab029a62244",
+  "packaged": "2026-12-18T07:47:33.920358+00:00"
+}
