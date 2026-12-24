@@ -1,0 +1,16 @@
+{
+  "asset": "evosim-gpt-sol-sequential-v2-r1-linux-x86_64.tar.gz",
+  "sha256": "23fc45a0e4d3d0d32384954c6478b329880a613bdfac471566156a2603a7cffa",
+  "size_bytes": 896735,
+  "build_ok": true,
+  "self_contained": true,
+  "self_contained_detail": "",
+  "screenshots": [
+    "main.png",
+    "activity.png",
+    "charts.png"
+  ],
+  "release_tag": "gpt-sol-sequential-v2-r1",
+  "source_commit": "1780a34e041f5e997b8e02393fc637b67443b0e0",
+  "packaged": "2026-12-24T23:47:37.763640+00:00"
+}
