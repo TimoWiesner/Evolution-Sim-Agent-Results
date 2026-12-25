@@ -74,3 +74,20 @@ Not included:
   - Terra's harness had one uncommitted change: its profile was switched to `gpt-6.1-terra` before the start.
 - **Not counted:** waiting for provider usage limits and calls repeated after outages are not counted. They cost real time (Opus about 19 h of waiting, Sol about 12 h), but that time is not part of agent time.
 - **One run each:** there is one run per model, on one machine, with Claude Code 2.1.325 / 2.1.328 and codex-cli 0.164.0. Small differences, for example in agent time, should not be over-read.
+
+## Note on gpt-luna in benchmark version 2
+
+Added on 2026-12-25. The rest of this page covers version 1 only.
+
+The published version 2 run of gpt-luna (`v2-codex0164-r1`: 29/29 tasks, 48/48 hidden checks) was the third attempt, and it used an older Codex CLI than the other GPT runs in version 2:
+
+| Run | codex-cli | Tasks done | Blocked | Published |
+|---|---|---|---|---|
+| `v2-r1` | 0.178.0 | 5/29 | TASK-006, TASK-008 | no |
+| `v2-r2` | 0.178.0 | 2/29 | TASK-003, TASK-004 | no |
+| `v2-codex0164-r1` | 0.164.0 | 29/29 | none | yes |
+
+- **Why the first two stopped:** the agent repeatedly ended an implement phase without writing the required handoff file. The harness retries a failed phase once and then blocks the task, and the tasks that depend on it cannot start.
+- **What changed:** only the Codex CLI version. Harness commit (`bb0b023`), container image, model and reasoning setting were the same in all three runs.
+- **What this suggests:** a problem between this model and codex-cli 0.178.0. One successful run does not prove it. The Astra, Sol and Terra runs finished with 0.178.0.
+- **When comparing:** the result shows what Luna can do with 0.164.0. It does not show how reliably Luna finishes the benchmark.
