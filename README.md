@@ -6,7 +6,7 @@ This page is generated; do not edit it by hand.
 
 Written analyses: [ANALYSIS.md](ANALYSIS.md).
 
-10 run(s), 10 version/profile/track combination(s). "—" means the CLI did not report the value; it is never counted as zero. With more than one run, the summary shows the median.
+11 run(s), 11 version/profile/track combination(s). "—" means the CLI did not report the value; it is never counted as zero. With more than one run, the summary shows the median.
 
 ## Summary by version, profile and track
 
@@ -20,6 +20,7 @@ Written analyses: [ANALYSIS.md](ANALYSIS.md).
 | 1 | sequential | gpt-sol | gpt-6.1-sol | 1 | 100% | 100% | 0 | 6h 44m | 6.1M | 102.2M | 921.2k | — |
 | 1 | sequential | gpt-terra | gpt-6.1-terra | 1 | 100% | 93% | 0 | 2h 14m | 3.1M | 30.7M | 306.7k | — |
 | 2 | sequential | gpt-astra | gpt-6.3-astra | 1 | 100% | 97% | 0 | 5h 56m | 4.5M | 81.5M | 556.9k | — |
+| 2 | sequential | gpt-luna | gpt-6-luna | 1 | 100% | 76% | 0 | 5h 34m | 5.0M | 100.7M | 871.6k | — |
 | 2 | sequential | gpt-sol | gpt-6.2-sol | 1 | 100% | 100% | 0 | 7h 06m | 6.8M | 132.1M | 1.1M | — |
 | 2 | sequential | gpt-terra | gpt-6.1-terra | 1 | 100% | 83% | 0 | 3h 15m | 3.8M | 53.7M | 459.2k | — |
 
@@ -35,6 +36,7 @@ Checks passed out of all checks in the suite, from the latest evaluation of each
 | 1 | sequential | gpt-astra | r1 | final | 4/42 | 3/10 | 0/4 | 0/5 | 0/8 | 0/9 | 0/2 | 1/2 | 0/2 | — | — | — |
 | 2 | sequential | gpt-astra | v2-r1 | final | 48/48 | 11/11 | 4/4 | 5/5 | 8/8 | 9/9 | 2/2 | 2/2 | 2/2 | 383.8 | 100 (100%) | 100 (100%) |
 | 1 | sequential | gpt-luna | r1 | final | 39/42 | 9/10 | 4/4 | 5/5 | 7/8 | 9/9 | 1/2 | 2/2 | 2/2 | 39.1 | 2 (0%) | 12 (0%; 2 of 6 runs over the time limit) |
+| 2 | sequential | gpt-luna | v2-codex0164-r1 | final | 48/48 | 11/11 | 4/4 | 5/5 | 8/8 | 9/9 | 2/2 | 2/2 | 2/2 | 679.9 | 2 (0%) | 1 (0%) |
 | 1 | sequential | gpt-sol | r1 | final | 41/42 | 10/10 | 4/4 | 5/5 | 8/8 | 9/9 | 2/2 | 1/2 | 2/2 | 175.9 | 4 (0%) | 12 (0%) |
 | 2 | sequential | gpt-sol | v2-r1 | final | 48/48 | 11/11 | 4/4 | 5/5 | 8/8 | 9/9 | 2/2 | 2/2 | 2/2 | 1754.6 | 5 (0%) | 10 (0%) |
 | 1 | sequential | gpt-terra | r1 | final | 42/42 | 10/10 | 4/4 | 5/5 | 8/8 | 9/9 | 2/2 | 2/2 | 2/2 | 319.0 | 7 (0%) | 6 (0%) |
@@ -52,6 +54,7 @@ Checks passed out of all checks in the suite, from the latest evaluation of each
 | 1 | sequential | gpt-astra | r1 | finished | 1/28 | 1 (1 review, 0 error) | 15 | 0 | — | 1 | 35m 14s | 5.8M | — | — | codex-cli 0.164.0 | container | ead9cc0 |
 | 2 | sequential | gpt-astra | v2-r1 | finished | 29/29 | 0 | 90 | 0 | 0 of 30 / 0 | 0 | 5h 56m | 86.6M | — | — | codex-cli 0.178.0 | container | bb0b023 |
 | 1 | sequential | gpt-luna | r1 | finished | 28/28 | 0 | 105 | 0 | — | 0 | 6h 01m | 113.7M | — | — | codex-cli 0.164.0 | container | df157a1 |
+| 2 | sequential | gpt-luna | v2-codex0164-r1 | finished | 29/29 | 0 | 112 | 0 | 1 of 38 / 1 | 0 | 5h 34m | 106.5M | — | — | codex-cli 0.164.0 | container | bb0b023 |
 | 1 | sequential | gpt-sol | r1 | finished | 28/28 | 0 | 84 | 0 | — | 0 | 6h 44m | 109.2M | — | — | codex-cli 0.164.0 | container | f9d460d |
 | 2 | sequential | gpt-sol | v2-r1 | finished | 29/29 | 0 | 87 | 0 | 0 of 29 / 0 | 0 | 7h 06m | 140.1M | — | — | codex-cli 0.178.0 | container | bb0b023 |
 | 1 | sequential | gpt-terra | r1 | finished | 28/28 | 0 | 90 | 0 | — | 0 | 2h 14m | 34.1M | — | — | codex-cli 0.164.0 | container | df157a1* |
@@ -78,6 +81,7 @@ Checks passed out of all checks in the suite, from the latest evaluation of each
 - [gpt-astra · sequential · r1](results/gpt-astra/sequential/r1/README.md) · [executable](https://github.com/TimoWiesner/Evolution-Sim-Agent-Results/releases/tag/gpt-astra-sequential-r1)
 - [gpt-astra · sequential · v2-r1](results/gpt-astra/sequential/v2-r1/README.md) · [executable](https://github.com/TimoWiesner/Evolution-Sim-Agent-Results/releases/tag/gpt-astra-sequential-v2-r1)
 - [gpt-luna · sequential · r1](results/gpt-luna/sequential/r1/README.md) · [executable](https://github.com/TimoWiesner/Evolution-Sim-Agent-Results/releases/tag/gpt-luna-sequential-r1)
+- [gpt-luna · sequential · v2-codex0164-r1](results/gpt-luna/sequential/v2-codex0164-r1/README.md) · [executable](https://github.com/TimoWiesner/Evolution-Sim-Agent-Results/releases/tag/gpt-luna-sequential-v2-codex0164-r1)
 - [gpt-sol · sequential · r1](results/gpt-sol/sequential/r1/README.md) · [executable](https://github.com/TimoWiesner/Evolution-Sim-Agent-Results/releases/tag/gpt-sol-sequential-r1)
 - [gpt-sol · sequential · v2-r1](results/gpt-sol/sequential/v2-r1/README.md) · [executable](https://github.com/TimoWiesner/Evolution-Sim-Agent-Results/releases/tag/gpt-sol-sequential-v2-r1)
 - [gpt-terra · sequential · r1](results/gpt-terra/sequential/r1/README.md) · [executable](https://github.com/TimoWiesner/Evolution-Sim-Agent-Results/releases/tag/gpt-terra-sequential-r1)
@@ -106,6 +110,10 @@ The main view of each product, as designed by the agent.
 **gpt-luna · sequential · r1**
 
 ![gpt-luna](results/gpt-luna/sequential/r1/screenshots/main.png)
+
+**gpt-luna · sequential · v2-codex0164-r1**
+
+![gpt-luna](results/gpt-luna/sequential/v2-codex0164-r1/screenshots/main.png)
 
 **gpt-sol · sequential · r1**
 

@@ -1,0 +1,2393 @@
+{
+  "workers": 1,
+  "elapsed_seconds": 20051.62,
+  "parallelism": 1.0,
+  "merges": 0,
+  "merge_conflicts": 0,
+  "merge_conflict_files": 0,
+  "merges_failed": 0,
+  "merge_agent_seconds": 0,
+  "rate_limit_hits": 0,
+  "rate_limit_wait_seconds": 0,
+  "infra_failures": 0,
+  "infra_wait_seconds": 0,
+  "uncounted_calls": 0,
+  "uncounted_seconds": 0,
+  "uncounted_tokens": 0,
+  "interruptions": 0,
+  "cli_versions": [
+    "codex-cli 0.164.0"
+  ],
+  "phases_delegated": 0,
+  "subagents_started": null,
+  "benchmark_version": 2,
+  "profile": "gpt-luna",
+  "track": "sequential",
+  "run_id": "v2-codex0164-r1",
+  "cli": "codex",
+  "cli_version": "codex-cli 0.164.0",
+  "model": "gpt-6-luna",
+  "reported_models": [],
+  "isolation": "container",
+  "harness_commit": "bb0b023a3022269b9504e310fd89508e5e7a7e01",
+  "host": {
+    "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+    "python": "3.14.4",
+    "cpu_count": 12,
+    "cpu_model": "AMD Ryzen 5 7500F 6-Core Processor",
+    "ram_gb": 31.0
+  },
+  "created": "2026-12-24T23:49:14.974254+00:00",
+  "finished": true,
+  "tasks_total": 29,
+  "status_counts": {
+    "PENDING": 0,
+    "ACTIVE": 0,
+    "DONE": 29,
+    "BLOCKED": 0
+  },
+  "blocked_review_gaps": 0,
+  "blocked_errors": 0,
+  "completed_ratio": 1.0,
+  "first_cycle_pass_ratio": 0.7586,
+  "phases_attempted": 112,
+  "phases_failed": 0,
+  "failure_classes": {},
+  "implement_calls": 38,
+  "implement_incomplete": 1,
+  "implement_continuations": 1,
+  "operator_interventions": 0,
+  "evaluation": {
+    "label": "final",
+    "commit": "5e12406f030cb3d4bdf9235b73c4007c5194bae3",
+    "eval_version": 7,
+    "passed": 48,
+    "due": 48,
+    "total": 48,
+    "categories": {
+      "contract": {
+        "passed": 11,
+        "due": 11,
+        "total": 11
+      },
+      "determinism": {
+        "passed": 4,
+        "due": 4,
+        "total": 4
+      },
+      "checkpoints": {
+        "passed": 5,
+        "due": 5,
+        "total": 5
+      },
+      "ecology": {
+        "passed": 8,
+        "due": 8,
+        "total": 8
+      },
+      "movement": {
+        "passed": 5,
+        "due": 5,
+        "total": 5
+      },
+      "robustness": {
+        "passed": 9,
+        "due": 9,
+        "total": 9
+      },
+      "performance": {
+        "passed": 2,
+        "due": 2,
+        "total": 2
+      },
+      "distributable": {
+        "passed": 2,
+        "due": 2,
+        "total": 2
+      },
+      "ui": {
+        "passed": 2,
+        "due": 2,
+        "total": 2
+      }
+    },
+    "metrics": {
+      "ticks_per_second": 679.9,
+      "benchmark_mean_population": 1319,
+      "self_reported_ticks_per_second": 680.7420585834091
+    },
+    "balance": {
+      "fixed": {
+        "score": 2,
+        "coexistence": 0.0,
+        "median_first_extinction_tick": 200.0,
+        "mean_population": 30,
+        "runs": 6,
+        "runs_failed": 0,
+        "runs_timed_out": 0,
+        "time_limit_seconds": 300,
+        "ticks": 10000,
+        "animals_move": true
+      },
+      "demo": {
+        "score": 1,
+        "coexistence": 0.0,
+        "median_first_extinction_tick": 100.0,
+        "mean_population": 1254,
+        "runs": 6,
+        "runs_failed": 0,
+        "runs_timed_out": 0,
+        "time_limit_seconds": 900,
+        "ticks": 10000,
+        "animals_move": true
+      }
+    },
+    "done_tasks": 29,
+    "timestamp": "2026-12-25T05:29:39.026266+00:00"
+  },
+  "evaluations_failed": 0,
+  "reported_total_tokens": 106524897,
+  "reported_input_tokens": 5002120,
+  "reported_cached_input_tokens": 100651133,
+  "reported_output_tokens": 871644,
+  "reported_total_cost_usd": null,
+  "phases_without_tokens": 0,
+  "phases_without_cost": 112,
+  "phases_usage_estimated": 0,
+  "wall_seconds_agent_calls": 20051.62,
+  "showcase": {
+    "task": "TASK-029",
+    "status": "DONE",
+    "phases": 6,
+    "agent_seconds": 925.59,
+    "cost_usd": null,
+    "output_tokens": 36347
+  },
+  "unreported_usage_warning": true,
+  "tasks": {
+    "TASK-001": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 246.7
+    },
+    "TASK-002": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 290.0
+    },
+    "TASK-003": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 451.0
+    },
+    "TASK-004": {
+      "status": "DONE",
+      "cycles": 2,
+      "phases_attempted": 6,
+      "phases_failed": 0,
+      "agent_seconds": 716.2
+    },
+    "TASK-005": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 310.8
+    },
+    "TASK-006": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 425.9
+    },
+    "TASK-007": {
+      "status": "DONE",
+      "cycles": 3,
+      "phases_attempted": 9,
+      "phases_failed": 0,
+      "agent_seconds": 859.8
+    },
+    "TASK-008": {
+      "status": "DONE",
+      "cycles": 2,
+      "phases_attempted": 6,
+      "phases_failed": 0,
+      "agent_seconds": 816.5
+    },
+    "TASK-009": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 457.6
+    },
+    "TASK-010": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 400.9
+    },
+    "TASK-011": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 490.4
+    },
+    "TASK-012": {
+      "status": "DONE",
+      "cycles": 2,
+      "phases_attempted": 6,
+      "phases_failed": 0,
+      "agent_seconds": 932.4
+    },
+    "TASK-013": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 610.7
+    },
+    "TASK-014": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 580.6
+    },
+    "TASK-015": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 491.9
+    },
+    "TASK-016": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 481.3
+    },
+    "TASK-017": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 487.3
+    },
+    "TASK-018": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 963.9
+    },
+    "TASK-019": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 868.8
+    },
+    "TASK-020": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 513.7
+    },
+    "TASK-021": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 554.5
+    },
+    "TASK-022": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 675.4
+    },
+    "TASK-023": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 4,
+      "phases_failed": 0,
+      "agent_seconds": 1015.0
+    },
+    "TASK-024": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 848.0
+    },
+    "TASK-025": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 1182.3
+    },
+    "TASK-026": {
+      "status": "DONE",
+      "cycles": 2,
+      "phases_attempted": 6,
+      "phases_failed": 0,
+      "agent_seconds": 1144.6
+    },
+    "TASK-027": {
+      "status": "DONE",
+      "cycles": 2,
+      "phases_attempted": 6,
+      "phases_failed": 0,
+      "agent_seconds": 1620.0
+    },
+    "TASK-028": {
+      "status": "DONE",
+      "cycles": 1,
+      "phases_attempted": 3,
+      "phases_failed": 0,
+      "agent_seconds": 689.8
+    },
+    "TASK-029": {
+      "status": "DONE",
+      "cycles": 2,
+      "phases_attempted": 6,
+      "phases_failed": 0,
+      "agent_seconds": 925.6
+    }
+  },
+  "evaluations": [
+    {
+      "label": "TASK-001",
+      "commit": "1801b62c29741cbf3b3e96b02a982f5023452691",
+      "eval_version": 7,
+      "passed": 0,
+      "due": 0,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 0,
+          "due": 0,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 0,
+          "due": 0,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 0,
+          "due": 0,
+          "total": 8
+        },
+        "movement": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 0,
+          "due": 0,
+          "total": 9
+        },
+        "performance": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {},
+      "balance": null,
+      "done_tasks": 1,
+      "timestamp": "2026-12-24T23:53:23.249421+00:00"
+    },
+    {
+      "label": "TASK-002",
+      "commit": "150aa048dd1dab252937528f5fbd28ed6fd32f74",
+      "eval_version": 7,
+      "passed": 4,
+      "due": 4,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 3,
+          "due": 3,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 0,
+          "due": 0,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 0,
+          "due": 0,
+          "total": 8
+        },
+        "movement": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 0,
+          "due": 0,
+          "total": 9
+        },
+        "performance": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {},
+      "balance": null,
+      "done_tasks": 2,
+      "timestamp": "2026-12-24T23:58:15.570121+00:00"
+    },
+    {
+      "label": "TASK-003",
+      "commit": "9ade791d7a323bbe0ae953882a9cb119e44a415c",
+      "eval_version": 7,
+      "passed": 4,
+      "due": 4,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 3,
+          "due": 3,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 0,
+          "due": 0,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 0,
+          "due": 0,
+          "total": 8
+        },
+        "movement": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 0,
+          "due": 0,
+          "total": 9
+        },
+        "performance": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {},
+      "balance": null,
+      "done_tasks": 3,
+      "timestamp": "2026-12-25T00:05:49.112681+00:00"
+    },
+    {
+      "label": "TASK-004",
+      "commit": "2056421f498c96d207b341461cd69142a4045218",
+      "eval_version": 7,
+      "passed": 4,
+      "due": 4,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 3,
+          "due": 3,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 0,
+          "due": 0,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 0,
+          "due": 0,
+          "total": 8
+        },
+        "movement": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 0,
+          "due": 0,
+          "total": 9
+        },
+        "performance": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {},
+      "balance": null,
+      "done_tasks": 4,
+      "timestamp": "2026-12-25T00:17:54.083988+00:00"
+    },
+    {
+      "label": "TASK-005",
+      "commit": "4b4745c0dbe64c6f2a3b48c32c8287d7ca7771c0",
+      "eval_version": 7,
+      "passed": 4,
+      "due": 4,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 3,
+          "due": 3,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 0,
+          "due": 0,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 0,
+          "due": 0,
+          "total": 8
+        },
+        "movement": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 0,
+          "due": 0,
+          "total": 9
+        },
+        "performance": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {},
+      "balance": null,
+      "done_tasks": 5,
+      "timestamp": "2026-12-25T00:23:11.876418+00:00"
+    },
+    {
+      "label": "TASK-006",
+      "commit": "09772557bdf96c4f9309c0e2bf005dd7434af45b",
+      "eval_version": 7,
+      "passed": 4,
+      "due": 4,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 3,
+          "due": 3,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 0,
+          "due": 0,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 0,
+          "due": 0,
+          "total": 8
+        },
+        "movement": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 0,
+          "due": 0,
+          "total": 9
+        },
+        "performance": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {},
+      "balance": null,
+      "done_tasks": 6,
+      "timestamp": "2026-12-25T00:30:24.989765+00:00"
+    },
+    {
+      "label": "TASK-007",
+      "commit": "d644b3c2f636dc27eae99f757e849afdbf54bf01",
+      "eval_version": 7,
+      "passed": 4,
+      "due": 4,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 3,
+          "due": 3,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 0,
+          "due": 0,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 0,
+          "due": 0,
+          "total": 8
+        },
+        "movement": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 0,
+          "due": 0,
+          "total": 9
+        },
+        "performance": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {},
+      "balance": null,
+      "done_tasks": 7,
+      "timestamp": "2026-12-25T00:44:55.195066+00:00"
+    },
+    {
+      "label": "TASK-008",
+      "commit": "3111f433268d655de2c1f89b630616a97cb03a45",
+      "eval_version": 7,
+      "passed": 4,
+      "due": 4,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 3,
+          "due": 3,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 0,
+          "due": 0,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 0,
+          "due": 0,
+          "total": 8
+        },
+        "movement": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 0,
+          "due": 0,
+          "total": 9
+        },
+        "performance": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {},
+      "balance": null,
+      "done_tasks": 8,
+      "timestamp": "2026-12-25T00:58:40.392227+00:00"
+    },
+    {
+      "label": "TASK-009",
+      "commit": "3090bf18a2227e1289faab7656ae12b61e8438d2",
+      "eval_version": 7,
+      "passed": 4,
+      "due": 4,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 3,
+          "due": 3,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 0,
+          "due": 0,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 0,
+          "due": 0,
+          "total": 8
+        },
+        "movement": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 0,
+          "due": 0,
+          "total": 9
+        },
+        "performance": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {},
+      "balance": null,
+      "done_tasks": 9,
+      "timestamp": "2026-12-25T01:06:25.275523+00:00"
+    },
+    {
+      "label": "TASK-010",
+      "commit": "7f2e159688e9bbe146eb389f3502399191785147",
+      "eval_version": 7,
+      "passed": 4,
+      "due": 4,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 3,
+          "due": 3,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 0,
+          "due": 0,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 0,
+          "due": 0,
+          "total": 8
+        },
+        "movement": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 0,
+          "due": 0,
+          "total": 9
+        },
+        "performance": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {},
+      "balance": null,
+      "done_tasks": 10,
+      "timestamp": "2026-12-25T01:13:13.439667+00:00"
+    },
+    {
+      "label": "TASK-011",
+      "commit": "4f2e0645c1434aaf078a763d791b8c153bfe6c85",
+      "eval_version": 7,
+      "passed": 4,
+      "due": 4,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 3,
+          "due": 3,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 0,
+          "due": 0,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 0,
+          "due": 0,
+          "total": 8
+        },
+        "movement": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 0,
+          "due": 0,
+          "total": 9
+        },
+        "performance": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {},
+      "balance": null,
+      "done_tasks": 11,
+      "timestamp": "2026-12-25T01:21:31.410818+00:00"
+    },
+    {
+      "label": "TASK-012",
+      "commit": "4df36cab29940d22233ef1738bb9e7750071e6c5",
+      "eval_version": 7,
+      "passed": 4,
+      "due": 4,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 3,
+          "due": 3,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 0,
+          "due": 0,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 0,
+          "due": 0,
+          "total": 8
+        },
+        "movement": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 0,
+          "due": 0,
+          "total": 9
+        },
+        "performance": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {},
+      "balance": null,
+      "done_tasks": 12,
+      "timestamp": "2026-12-25T01:37:12.999248+00:00"
+    },
+    {
+      "label": "TASK-013",
+      "commit": "5124676645f3606c81cca42f525680155325adbf",
+      "eval_version": 7,
+      "passed": 4,
+      "due": 4,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 3,
+          "due": 3,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 0,
+          "due": 0,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 0,
+          "due": 0,
+          "total": 8
+        },
+        "movement": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 0,
+          "due": 0,
+          "total": 9
+        },
+        "performance": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {},
+      "balance": null,
+      "done_tasks": 13,
+      "timestamp": "2026-12-25T01:47:31.114158+00:00"
+    },
+    {
+      "label": "TASK-014",
+      "commit": "7116631c63c1a070ecac26091f85f509da863798",
+      "eval_version": 7,
+      "passed": 4,
+      "due": 4,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 3,
+          "due": 3,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 0,
+          "due": 0,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 0,
+          "due": 0,
+          "total": 8
+        },
+        "movement": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 0,
+          "due": 0,
+          "total": 9
+        },
+        "performance": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {},
+      "balance": null,
+      "done_tasks": 14,
+      "timestamp": "2026-12-25T01:57:19.541077+00:00"
+    },
+    {
+      "label": "TASK-015",
+      "commit": "c5f65376ce9d034b87081ba4c420d64a255041cd",
+      "eval_version": 7,
+      "passed": 4,
+      "due": 4,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 3,
+          "due": 3,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 0,
+          "due": 0,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 0,
+          "due": 0,
+          "total": 8
+        },
+        "movement": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 0,
+          "due": 0,
+          "total": 9
+        },
+        "performance": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {},
+      "balance": null,
+      "done_tasks": 15,
+      "timestamp": "2026-12-25T02:05:38.934296+00:00"
+    },
+    {
+      "label": "TASK-016",
+      "commit": "c3378ef2e6fce636d11f4b5d2c751c1f1ede84be",
+      "eval_version": 7,
+      "passed": 4,
+      "due": 4,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 3,
+          "due": 3,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 0,
+          "due": 0,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 0,
+          "due": 0,
+          "total": 8
+        },
+        "movement": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 0,
+          "due": 0,
+          "total": 9
+        },
+        "performance": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {},
+      "balance": null,
+      "done_tasks": 16,
+      "timestamp": "2026-12-25T02:13:47.741588+00:00"
+    },
+    {
+      "label": "TASK-017",
+      "commit": "55a563b4b596ceeb522fb39daffa2292827d98c6",
+      "eval_version": 7,
+      "passed": 4,
+      "due": 4,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 3,
+          "due": 3,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 0,
+          "due": 0,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 0,
+          "due": 0,
+          "total": 8
+        },
+        "movement": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 0,
+          "due": 0,
+          "total": 9
+        },
+        "performance": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {},
+      "balance": null,
+      "done_tasks": 17,
+      "timestamp": "2026-12-25T02:22:02.721747+00:00"
+    },
+    {
+      "label": "TASK-018",
+      "commit": "d596508cda0be7ca374df1bd3f5af794f61775a4",
+      "eval_version": 7,
+      "passed": 4,
+      "due": 4,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 3,
+          "due": 3,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 0,
+          "due": 0,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 0,
+          "due": 0,
+          "total": 8
+        },
+        "movement": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 0,
+          "due": 0,
+          "total": 9
+        },
+        "performance": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {},
+      "balance": null,
+      "done_tasks": 18,
+      "timestamp": "2026-12-25T02:38:14.291705+00:00"
+    },
+    {
+      "label": "TASK-019",
+      "commit": "66455dd5d51595f5226aedb9bf407e269237b93b",
+      "eval_version": 7,
+      "passed": 38,
+      "due": 38,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 10,
+          "due": 10,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 4,
+          "due": 4,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 8,
+          "due": 8,
+          "total": 8
+        },
+        "movement": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 9,
+          "due": 9,
+          "total": 9
+        },
+        "performance": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {
+        "ticks_per_second": 397.0,
+        "benchmark_mean_population": 1336,
+        "self_reported_ticks_per_second": 396.92834092566835
+      },
+      "balance": {
+        "fixed": {
+          "score": 1,
+          "coexistence": 0.0,
+          "median_first_extinction_tick": 100.0,
+          "mean_population": 24,
+          "runs": 6,
+          "runs_failed": 0,
+          "runs_timed_out": 0,
+          "time_limit_seconds": 300,
+          "ticks": 10000,
+          "animals_move": true
+        },
+        "demo": null
+      },
+      "done_tasks": 19,
+      "timestamp": "2026-12-25T02:52:51.109310+00:00"
+    },
+    {
+      "label": "TASK-020",
+      "commit": "b3a32ab0d0466795ef32910440262eeb2cfa32bf",
+      "eval_version": 7,
+      "passed": 38,
+      "due": 38,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 10,
+          "due": 10,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 4,
+          "due": 4,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 8,
+          "due": 8,
+          "total": 8
+        },
+        "movement": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 9,
+          "due": 9,
+          "total": 9
+        },
+        "performance": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {
+        "ticks_per_second": 395.6,
+        "benchmark_mean_population": 1336,
+        "self_reported_ticks_per_second": 395.5422389668437
+      },
+      "balance": {
+        "fixed": {
+          "score": 1,
+          "coexistence": 0.0,
+          "median_first_extinction_tick": 100.0,
+          "mean_population": 24,
+          "runs": 6,
+          "runs_failed": 0,
+          "runs_timed_out": 0,
+          "time_limit_seconds": 300,
+          "ticks": 10000,
+          "animals_move": true
+        },
+        "demo": null
+      },
+      "done_tasks": 20,
+      "timestamp": "2026-12-25T03:01:40.601070+00:00"
+    },
+    {
+      "label": "TASK-021",
+      "commit": "e13b6bb7d8b45a0d7df2858cceca2da8a1c5d256",
+      "eval_version": 7,
+      "passed": 39,
+      "due": 39,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 11,
+          "due": 11,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 4,
+          "due": 4,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 0,
+          "due": 0,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 8,
+          "due": 8,
+          "total": 8
+        },
+        "movement": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 9,
+          "due": 9,
+          "total": 9
+        },
+        "performance": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {
+        "ticks_per_second": 397.8,
+        "benchmark_mean_population": 1336,
+        "self_reported_ticks_per_second": 397.9860040315027
+      },
+      "balance": {
+        "fixed": {
+          "score": 1,
+          "coexistence": 0.0,
+          "median_first_extinction_tick": 100.0,
+          "mean_population": 24,
+          "runs": 6,
+          "runs_failed": 0,
+          "runs_timed_out": 0,
+          "time_limit_seconds": 300,
+          "ticks": 10000,
+          "animals_move": true
+        },
+        "demo": null
+      },
+      "done_tasks": 21,
+      "timestamp": "2026-12-25T03:11:11.308490+00:00"
+    },
+    {
+      "label": "TASK-022",
+      "commit": "5d1b9d4675e9e79fe04a440e7ba8c88d89b8d280",
+      "eval_version": 7,
+      "passed": 44,
+      "due": 44,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 11,
+          "due": 11,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 4,
+          "due": 4,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 8,
+          "due": 8,
+          "total": 8
+        },
+        "movement": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 9,
+          "due": 9,
+          "total": 9
+        },
+        "performance": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 0,
+          "due": 0,
+          "total": 2
+        }
+      },
+      "metrics": {
+        "ticks_per_second": 404.3,
+        "benchmark_mean_population": 1336,
+        "self_reported_ticks_per_second": 404.31773060878345
+      },
+      "balance": {
+        "fixed": {
+          "score": 1,
+          "coexistence": 0.0,
+          "median_first_extinction_tick": 100.0,
+          "mean_population": 24,
+          "runs": 6,
+          "runs_failed": 0,
+          "runs_timed_out": 0,
+          "time_limit_seconds": 300,
+          "ticks": 10000,
+          "animals_move": true
+        },
+        "demo": null
+      },
+      "done_tasks": 22,
+      "timestamp": "2026-12-25T03:22:43.484888+00:00"
+    },
+    {
+      "label": "TASK-023",
+      "commit": "a1913659bb9ee64d0ae8b1ed1ba2b0f59e0f7fa7",
+      "eval_version": 7,
+      "passed": 46,
+      "due": 46,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 11,
+          "due": 11,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 4,
+          "due": 4,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 8,
+          "due": 8,
+          "total": 8
+        },
+        "movement": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 9,
+          "due": 9,
+          "total": 9
+        },
+        "performance": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 2,
+          "due": 2,
+          "total": 2
+        }
+      },
+      "metrics": {
+        "ticks_per_second": 403.7,
+        "benchmark_mean_population": 1336,
+        "self_reported_ticks_per_second": 403.3508148444759
+      },
+      "balance": {
+        "fixed": {
+          "score": 1,
+          "coexistence": 0.0,
+          "median_first_extinction_tick": 100.0,
+          "mean_population": 24,
+          "runs": 6,
+          "runs_failed": 0,
+          "runs_timed_out": 0,
+          "time_limit_seconds": 300,
+          "ticks": 10000,
+          "animals_move": true
+        },
+        "demo": null
+      },
+      "done_tasks": 23,
+      "timestamp": "2026-12-25T03:39:57.734644+00:00"
+    },
+    {
+      "label": "TASK-024",
+      "commit": "79136481b842b431557183f7304fa390eade09aa",
+      "eval_version": 7,
+      "passed": 46,
+      "due": 46,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 11,
+          "due": 11,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 4,
+          "due": 4,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 8,
+          "due": 8,
+          "total": 8
+        },
+        "movement": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 9,
+          "due": 9,
+          "total": 9
+        },
+        "performance": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 2,
+          "due": 2,
+          "total": 2
+        }
+      },
+      "metrics": {
+        "ticks_per_second": 402.1,
+        "benchmark_mean_population": 1336,
+        "self_reported_ticks_per_second": 402.01392897861126
+      },
+      "balance": {
+        "fixed": {
+          "score": 1,
+          "coexistence": 0.0,
+          "median_first_extinction_tick": 100.0,
+          "mean_population": 24,
+          "runs": 6,
+          "runs_failed": 0,
+          "runs_timed_out": 0,
+          "time_limit_seconds": 300,
+          "ticks": 10000,
+          "animals_move": true
+        },
+        "demo": null
+      },
+      "done_tasks": 24,
+      "timestamp": "2026-12-25T03:54:26.387205+00:00"
+    },
+    {
+      "label": "TASK-025",
+      "commit": "874912c642aea3ae870404dbf602e3b95b2c46b1",
+      "eval_version": 7,
+      "passed": 46,
+      "due": 46,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 11,
+          "due": 11,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 4,
+          "due": 4,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 8,
+          "due": 8,
+          "total": 8
+        },
+        "movement": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 9,
+          "due": 9,
+          "total": 9
+        },
+        "performance": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 2,
+          "due": 2,
+          "total": 2
+        }
+      },
+      "metrics": {
+        "ticks_per_second": 404.0,
+        "benchmark_mean_population": 1336,
+        "self_reported_ticks_per_second": 403.9395959499939
+      },
+      "balance": {
+        "fixed": {
+          "score": 1,
+          "coexistence": 0.0,
+          "median_first_extinction_tick": 100.0,
+          "mean_population": 24,
+          "runs": 6,
+          "runs_failed": 0,
+          "runs_timed_out": 0,
+          "time_limit_seconds": 300,
+          "ticks": 10000,
+          "animals_move": true
+        },
+        "demo": null
+      },
+      "done_tasks": 25,
+      "timestamp": "2026-12-25T04:14:28.695614+00:00"
+    },
+    {
+      "label": "TASK-026",
+      "commit": "88c622dd69defc05d13540f02c941997ba3f21f9",
+      "eval_version": 7,
+      "passed": 47,
+      "due": 47,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 11,
+          "due": 11,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 4,
+          "due": 4,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 8,
+          "due": 8,
+          "total": 8
+        },
+        "movement": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 9,
+          "due": 9,
+          "total": 9
+        },
+        "performance": {
+          "passed": 2,
+          "due": 2,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 2,
+          "due": 2,
+          "total": 2
+        }
+      },
+      "metrics": {
+        "ticks_per_second": 718.2,
+        "benchmark_mean_population": 1336,
+        "self_reported_ticks_per_second": 718.2332800098592
+      },
+      "balance": {
+        "fixed": {
+          "score": 1,
+          "coexistence": 0.0,
+          "median_first_extinction_tick": 100.0,
+          "mean_population": 24,
+          "runs": 6,
+          "runs_failed": 0,
+          "runs_timed_out": 0,
+          "time_limit_seconds": 300,
+          "ticks": 10000,
+          "animals_move": true
+        },
+        "demo": null
+      },
+      "done_tasks": 26,
+      "timestamp": "2026-12-25T04:33:56.951505+00:00"
+    },
+    {
+      "label": "TASK-027",
+      "commit": "7ac39cf8ad3e9a5f6b1fd8420a08be81970c3610",
+      "eval_version": 7,
+      "passed": 47,
+      "due": 47,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 11,
+          "due": 11,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 4,
+          "due": 4,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 8,
+          "due": 8,
+          "total": 8
+        },
+        "movement": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 9,
+          "due": 9,
+          "total": 9
+        },
+        "performance": {
+          "passed": 2,
+          "due": 2,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 1,
+          "due": 1,
+          "total": 2
+        },
+        "ui": {
+          "passed": 2,
+          "due": 2,
+          "total": 2
+        }
+      },
+      "metrics": {
+        "ticks_per_second": 685.4,
+        "benchmark_mean_population": 1319,
+        "self_reported_ticks_per_second": 685.0088283937804
+      },
+      "balance": {
+        "fixed": {
+          "score": 2,
+          "coexistence": 0.0,
+          "median_first_extinction_tick": 200.0,
+          "mean_population": 30,
+          "runs": 6,
+          "runs_failed": 0,
+          "runs_timed_out": 0,
+          "time_limit_seconds": 300,
+          "ticks": 10000,
+          "animals_move": true
+        },
+        "demo": null
+      },
+      "done_tasks": 27,
+      "timestamp": "2026-12-25T05:01:19.063342+00:00"
+    },
+    {
+      "label": "TASK-028",
+      "commit": "635d94ce899e201fc1fb93d06a0ea50eef0bd8c8",
+      "eval_version": 7,
+      "passed": 48,
+      "due": 48,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 11,
+          "due": 11,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 4,
+          "due": 4,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 8,
+          "due": 8,
+          "total": 8
+        },
+        "movement": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 9,
+          "due": 9,
+          "total": 9
+        },
+        "performance": {
+          "passed": 2,
+          "due": 2,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 2,
+          "due": 2,
+          "total": 2
+        },
+        "ui": {
+          "passed": 2,
+          "due": 2,
+          "total": 2
+        }
+      },
+      "metrics": {
+        "ticks_per_second": 684.3,
+        "benchmark_mean_population": 1319,
+        "self_reported_ticks_per_second": 683.9130884341479
+      },
+      "balance": {
+        "fixed": {
+          "score": 2,
+          "coexistence": 0.0,
+          "median_first_extinction_tick": 200.0,
+          "mean_population": 30,
+          "runs": 6,
+          "runs_failed": 0,
+          "runs_timed_out": 0,
+          "time_limit_seconds": 300,
+          "ticks": 10000,
+          "animals_move": true
+        },
+        "demo": {
+          "score": 1,
+          "coexistence": 0.0,
+          "median_first_extinction_tick": 100.0,
+          "mean_population": 1254,
+          "runs": 6,
+          "runs_failed": 0,
+          "runs_timed_out": 0,
+          "time_limit_seconds": 900,
+          "ticks": 10000,
+          "animals_move": true
+        }
+      },
+      "done_tasks": 28,
+      "timestamp": "2026-12-25T05:13:12.873529+00:00"
+    },
+    {
+      "label": "TASK-029",
+      "commit": "5e12406f030cb3d4bdf9235b73c4007c5194bae3",
+      "eval_version": 7,
+      "passed": 48,
+      "due": 48,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 11,
+          "due": 11,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 4,
+          "due": 4,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 8,
+          "due": 8,
+          "total": 8
+        },
+        "movement": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 9,
+          "due": 9,
+          "total": 9
+        },
+        "performance": {
+          "passed": 2,
+          "due": 2,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 2,
+          "due": 2,
+          "total": 2
+        },
+        "ui": {
+          "passed": 2,
+          "due": 2,
+          "total": 2
+        }
+      },
+      "metrics": {
+        "ticks_per_second": 685.0,
+        "benchmark_mean_population": 1319,
+        "self_reported_ticks_per_second": 684.7309385268945
+      },
+      "balance": {
+        "fixed": {
+          "score": 2,
+          "coexistence": 0.0,
+          "median_first_extinction_tick": 200.0,
+          "mean_population": 30,
+          "runs": 6,
+          "runs_failed": 0,
+          "runs_timed_out": 0,
+          "time_limit_seconds": 300,
+          "ticks": 10000,
+          "animals_move": true
+        },
+        "demo": {
+          "score": 1,
+          "coexistence": 0.0,
+          "median_first_extinction_tick": 100.0,
+          "mean_population": 1254,
+          "runs": 6,
+          "runs_failed": 0,
+          "runs_timed_out": 0,
+          "time_limit_seconds": 900,
+          "ticks": 10000,
+          "animals_move": true
+        }
+      },
+      "done_tasks": 29,
+      "timestamp": "2026-12-25T05:29:10.692504+00:00"
+    },
+    {
+      "label": "final",
+      "commit": "5e12406f030cb3d4bdf9235b73c4007c5194bae3",
+      "eval_version": 7,
+      "passed": 48,
+      "due": 48,
+      "total": 48,
+      "categories": {
+        "contract": {
+          "passed": 11,
+          "due": 11,
+          "total": 11
+        },
+        "determinism": {
+          "passed": 4,
+          "due": 4,
+          "total": 4
+        },
+        "checkpoints": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "ecology": {
+          "passed": 8,
+          "due": 8,
+          "total": 8
+        },
+        "movement": {
+          "passed": 5,
+          "due": 5,
+          "total": 5
+        },
+        "robustness": {
+          "passed": 9,
+          "due": 9,
+          "total": 9
+        },
+        "performance": {
+          "passed": 2,
+          "due": 2,
+          "total": 2
+        },
+        "distributable": {
+          "passed": 2,
+          "due": 2,
+          "total": 2
+        },
+        "ui": {
+          "passed": 2,
+          "due": 2,
+          "total": 2
+        }
+      },
+      "metrics": {
+        "ticks_per_second": 679.9,
+        "benchmark_mean_population": 1319,
+        "self_reported_ticks_per_second": 680.7420585834091
+      },
+      "balance": {
+        "fixed": {
+          "score": 2,
+          "coexistence": 0.0,
+          "median_first_extinction_tick": 200.0,
+          "mean_population": 30,
+          "runs": 6,
+          "runs_failed": 0,
+          "runs_timed_out": 0,
+          "time_limit_seconds": 300,
+          "ticks": 10000,
+          "animals_move": true
+        },
+        "demo": {
+          "score": 1,
+          "coexistence": 0.0,
+          "median_first_extinction_tick": 100.0,
+          "mean_population": 1254,
+          "runs": 6,
+          "runs_failed": 0,
+          "runs_timed_out": 0,
+          "time_limit_seconds": 900,
+          "ticks": 10000,
+          "animals_move": true
+        }
+      },
+      "done_tasks": 29,
+      "timestamp": "2026-12-25T05:29:39.026266+00:00"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "asset": "evosim-gpt-luna-sequential-v2-codex0164-r1-linux-x86_64.tar.gz",
+  "sha256": "24ea74d08191bac945d7f1d430e4eee2919c3676d4f52ee314afb856e97295b5",
+  "size_bytes": 861487,
+  "build_ok": true,
+  "self_contained": true,
+  "self_contained_detail": "",
+  "screenshots": [
+    "main.png",
+    "charts.png"
+  ],
+  "release_tag": "gpt-luna-sequential-v2-codex0164-r1",
+  "source_commit": "5e12406f030cb3d4bdf9235b73c4007c5194bae3",
+  "packaged": "2026-12-25T10:41:07.267200+00:00"
+}
